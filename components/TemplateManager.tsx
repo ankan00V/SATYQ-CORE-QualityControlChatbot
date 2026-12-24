@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 import * as _m from '../TemplateManager';
 export * from '../TemplateManager';
 export const TemplateManager = (_m as any).TemplateManager || (_m as any).default;

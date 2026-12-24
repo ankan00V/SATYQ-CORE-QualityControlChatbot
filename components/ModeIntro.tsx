@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 import * as _m from '../ModeIntro';
 export * from '../ModeIntro';
 export const ModeIntro = (_m as any).ModeIntro || (_m as any).default;

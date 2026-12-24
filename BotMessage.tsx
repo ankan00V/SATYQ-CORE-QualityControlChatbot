@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 
 import React, { useState, useEffect, useRef } from 'react';
 import { Message } from '../types';

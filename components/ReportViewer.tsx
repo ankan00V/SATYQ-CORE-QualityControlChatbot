@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 import * as _m from '../ReportViewer';
 export * from '../ReportViewer';
 export const ReportViewer = (_m as any).ReportViewer || (_m as any).default;

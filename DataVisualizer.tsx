@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 
 import React, { useState } from 'react';
 import { X, BarChart3, Activity, Play, FileJson, PieChart, TrendingUp, LayoutTemplate, Sparkles, Hexagon } from 'lucide-react';

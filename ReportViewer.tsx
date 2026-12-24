@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 
 import React from 'react';
 import { X, FileText, Copy, Check } from 'lucide-react';

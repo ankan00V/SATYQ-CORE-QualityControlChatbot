@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 import * as _m from '../BotMessage';
 export * from '../BotMessage';
 export const BotMessage = (_m as any).BotMessage || (_m as any).default;

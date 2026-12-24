@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 
 import React, { useState, useEffect } from 'react';
 import { X, ChevronRight, CheckCircle2, Map, Terminal, Activity, Shield, LayoutDashboard, MousePointer2 } from 'lucide-react';

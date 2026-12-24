@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 import * as _m from '../Sidebar';
 export * from '../Sidebar';
 export const Sidebar = (_m as any).Sidebar || (_m as any).default;

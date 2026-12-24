@@ -1,3 +1,23 @@
+# SATYQ-CORE-QualityControlChatbot
+
+**Created and developed by Ankan Ghosh**
+
+© 2026 Ankan Ghosh. All rights reserved.
+
+This repository is published for portfolio review, educational
+evaluation, and technical demonstration.
+
+Viewing this project does not grant permission to:
+- Claim this project or its implementation as your own.
+- Reproduce or redistribute its source code without permission.
+- Use substantial portions of the implementation in another
+  project without authorization.
+
+Original authorship and development history are documented
+through this repository's Git commit history.
+
+For permissions, contact the author.
+
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=32&duration=3000&pause=600&color=00FFD1&center=true&vCenter=true&width=900&lines=SATYQ+CORE;Industrial+AI+Interface;Intelligent+Quality.+Absolute+Truth.;Visual+Recon+%7C+Telemetry+%7C+Deep+Reasoning" />
 </p>

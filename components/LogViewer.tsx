@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 import * as _m from '../LogViewer';
 export * from '../LogViewer';
 export const LogViewer = (_m as any).LogViewer || (_m as any).default;

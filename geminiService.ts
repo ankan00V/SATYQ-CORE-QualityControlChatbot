@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 
 import { AppMode, ChartConfig, GroundingSource, Message } from "../types";
 import { SYSTEM_INSTRUCTION, MODELS } from "../constants";

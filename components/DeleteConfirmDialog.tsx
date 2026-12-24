@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 import * as _m from '../DeleteConfirmDialog';
 export * from '../DeleteConfirmDialog';
 export const DeleteConfirmDialog = (_m as any).DeleteConfirmDialog || (_m as any).default;

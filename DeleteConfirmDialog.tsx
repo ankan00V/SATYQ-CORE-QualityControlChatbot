@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 
 import React from 'react';
 import { AlertTriangle, Trash2, X } from 'lucide-react';

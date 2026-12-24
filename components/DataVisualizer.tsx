@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 import * as _m from '../DataVisualizer';
 export * from '../DataVisualizer';
 export const DataVisualizer = (_m as any).DataVisualizer || (_m as any).default;

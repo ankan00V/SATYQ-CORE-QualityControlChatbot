@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 import React from 'react';
 import { AppMode, ChatSession } from './types';
 import { Logo } from './Logo';

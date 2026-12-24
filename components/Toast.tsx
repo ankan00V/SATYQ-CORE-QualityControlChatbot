@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 import * as _m from '../Toast';
 export * from '../Toast';
 export const ToastContainer = (_m as any).ToastContainer || (_m as any).default;
